@@ -16,3 +16,11 @@ https://www.youtube.com/watch?v=xwTKHAzmIrc
 Download the free Windows launcher, create a free Flux account, and jump in. See you in the Rec Center!
 
 *Flux Rec is an unofficial fan-made project and is not affiliated with, endorsed by, or connected to Rec Room Inc.*
+
+
+## Platforms
+
+- **Windows: OUT NOW**
+- **iOS: beta**
+- **Quest: beta**
+- **Android: not available**
