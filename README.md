@@ -24,3 +24,8 @@ Download the free Windows launcher, create a free Flux account, and jump in. See
 - **iOS: beta**
 - **Quest: beta**
 - **Android: not available**
+## Dec 24 update — launcher v1.1.84 is out!
+
+Flux Rec just got faster: Rooms open quicker with Watch/Play, chat sends snappier, and settings toggles now stick right away. Grab the free Windows launcher above and jump in — see you in the Rec Center!
+
+- Release notes: https://github.com/riporipoteam-ctrl/rrflux/releases/tag/ripo-team-launcher-v1.1.84
