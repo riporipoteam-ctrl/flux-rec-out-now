@@ -29,3 +29,10 @@ Download the free Windows launcher, create a free Flux account, and jump in. See
 Flux Rec just got faster: Rooms open quicker with Watch/Play, chat sends snappier, and settings toggles now stick right away. Grab the free Windows launcher above and jump in — see you in the Rec Center!
 
 - Release notes: https://github.com/riporipoteam-ctrl/rrflux/releases/tag/ripo-team-launcher-v1.1.84
+
+## Christmas Eve update — launcher v1.1.87 is out! 🎄
+
+Merry Christmas Eve! Ripo Team Launcher v1.1.87 for Flux Rec is now the latest release, with redesigned setup, library, and automatic update screens. The free Windows launcher (22.2 MB) is available now — grab it and jump in, see you in the Rec Center!
+
+- Play / download: https://flux.sitey.my
+- Release notes: https://github.com/riporipoteam-ctrl/rrflux/releases/tag/ripo-team-launcher-v1.1.87
