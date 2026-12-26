@@ -2,7 +2,7 @@
 
 Flux Rec is a free, public, fan-made Rec Room revival by Ripo Team — live now.
 
-Hang out in the Rec Center, make your dorm your own, and jump into Paintball, Bowling and Stunt Runner with friends. There are also 9 radio stations with 98 songs to listen to while you play.
+Hang out in the Rec Center, make your dorm your own, and jump into Paintball, Bowling and Stunt Runner with friends. There are also 9 radio stations with 98 songs to listen while you play.
 
 ## Watch the trailer
 
@@ -24,6 +24,17 @@ Download the free Windows launcher, create a free Flux account, and jump in. See
 - **iOS: beta**
 - **Quest: beta**
 - **Android: not available**
+
+## Boxing Day update — Windows v1.1.91 is OUT NOW! 🎁
+
+Boxing Day build challenge: jump in today, build something festive in your dorm or a room, and show it off to friends in the Rec Center!
+
+Flux Rec v1.1.91 is OUT NOW on Windows. It's a free, unofficial social VR experience — a fan-made project that is not affiliated with Rec Room. iOS is in beta via Sideloadly, and Quest is in beta too.
+
+- Play / download: https://flux.sitey.my
+- Trailer: https://www.youtube.com/watch?v=xwTKHAzmIrc
+- Discord: https://discord.gg/fTj4TnRyV7
+
 ## Dec 24 update — launcher v1.1.84 is out!
 
 Flux Rec just got faster: Rooms open quicker with Watch/Play, chat sends snappier, and settings toggles now stick right away. Grab the free Windows launcher above and jump in — see you in the Rec Center!
